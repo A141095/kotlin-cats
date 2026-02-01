@@ -1,4 +1,4 @@
-package au.com.agl.kotlincats.data
+package com.example.kotlincats.data
 
 import au.com.agl.kotlincats.common.Callback
 import au.com.agl.kotlincats.data.model.Owner

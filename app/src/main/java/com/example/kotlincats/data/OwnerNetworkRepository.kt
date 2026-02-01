@@ -1,4 +1,4 @@
-package au.com.agl.kotlincats.data
+package com.example.kotlincats.data
 
 import android.util.Log
 import au.com.agl.kotlincats.common.Callback

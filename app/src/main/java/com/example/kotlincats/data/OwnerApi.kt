@@ -1,4 +1,4 @@
-package au.com.agl.kotlincats.data
+package com.example.kotlincats.data
 
 import au.com.agl.kotlincats.data.model.Owner
 import retrofit2.Call
