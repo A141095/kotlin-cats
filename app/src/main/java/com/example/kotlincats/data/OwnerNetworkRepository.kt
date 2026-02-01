@@ -1,8 +1,8 @@
 package com.example.kotlincats.data
 
 import android.util.Log
-import au.com.agl.kotlincats.common.Callback
-import au.com.agl.kotlincats.data.model.Owner
+import com.example.kotlincats.common.Callback
+import com.example.kotlincats.data.model.Owner
 import retrofit2.Call
 import retrofit2.Response
 

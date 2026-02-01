@@ -1,8 +1,8 @@
-package au.com.agl.kotlincats.domain
+package com.example.kotlincats.domain
 
-import au.com.agl.kotlincats.common.Callback
-import au.com.agl.kotlincats.data.OwnerRepository
-import au.com.agl.kotlincats.data.model.Owner
+import com.example.kotlincats.common.Callback
+import com.example.kotlincats.data.OwnerRepository
+import com.example.kotlincats.data.model.Owner
 
 class  MainUseCases(private val ownerRepository: OwnerRepository): MainFacade {
     override fun loadGroupedCats(callback: Callback<Any>) {

@@ -1,6 +1,6 @@
-package au.com.agl.kotlincats.domain
+package com.example.kotlincats.domain
 
-import au.com.agl.kotlincats.common.Callback
+import com.example.kotlincats.common.Callback
 
 interface MainFacade {
     fun loadGroupedCats(callback: Callback<Any>)

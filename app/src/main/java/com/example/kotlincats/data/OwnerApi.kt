@@ -1,6 +1,6 @@
 package com.example.kotlincats.data
 
-import au.com.agl.kotlincats.data.model.Owner
+import com.example.kotlincats.data.model.Owner
 import retrofit2.Call
 import retrofit2.http.GET
 
